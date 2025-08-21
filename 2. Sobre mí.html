@@ -3,44 +3,109 @@
 <head>
     <meta charset="UTF-8">
     <title>Sobre mí</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+        }
+        .contenido {
+            margin-left: 240px;
+            padding: 40px 30px;
+        }
+        .seccion {
+            background: #fff;
+            border-radius: 12px;
+            box-shadow: 0 4px 16px rgba(0,0,0,0.10);
+            padding: 40px 30px 30px 30px;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+        h2 {
+            color: #f77c1b;
+            margin-bottom: 18px;
+            text-align: center;
+        }
+        h3 {
+            color: #222;
+            margin-top: 28px;
+            margin-bottom: 10px;
+        }
+        ul {
+            color: #444;
+            margin-bottom: 18px;
+        }
+        .galeria {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            justify-content: center;
+            margin-bottom: 25px;
+        }
+        .galeria img {
+            width: 120px;
+            border-radius: 8px;
+            border: 2px solid #f77c1b33;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+        p, li {
+            color: #444;
+        }
+        @media (max-width: 800px) {
+            .contenido {
+                margin-left: 0;
+                padding: 20px 5px;
+            }
+            .seccion {
+                padding: 20px 5px;
+            }
+        }
+    </style>
 </head>
 <body>
-    <h2>Sobre mí</h2>
-    <p>Soy estudiante de Análisis y Desarrollo de Software en el SENA. Me apasiona la tecnología, la programación y el aprendizaje continuo. Disfruto trabajar en equipo y enfrentar nuevos retos.</p>
-    
-    <h3>Áreas de enfoque</h3>
-    <ul>
-        <li>Desarrollo web</li>
-        <li>Automatización de procesos</li>
-        <li>Resolución de problemas</li>
-    </ul>
-    
-    <h3>Galería de imágenes</h3>
-    <img src="Fotos/Captura de pantalla 2025-08-21 101407.png" alt="Proyecto 1" width="120">
-    <img src="Fotos/Captura de pantalla 2025-08-21 101538.png" alt="Codigo" width="120">
-    <img src="Fotos/Captura de pantalla 2025-08-21 101659.png" alt="Proyecto 2" width="120">
-    <img src="Fotos/Captura de pantalla 2025-08-21 101815.png" alt="Codigo" width="120">
-    
-    <h3>Objetivos académicos/profesionales</h3>
-    <ul>
-        <li>Finalizar mi formación tecnológica en el SENA</li>
-        <li>Participar en proyectos reales de desarrollo</li>
-        <li>Mejorar mis habilidades en programación y trabajo en equipo</li>
-    </ul>
+    <div class="contenido">
+        <div class="seccion">
+            <h2>Sobre mí</h2>
+            <p>Soy estudiante de Análisis y Desarrollo de Software en el SENA. Me apasiona la tecnología, la programación y el aprendizaje continuo. Disfruto trabajar en equipo y enfrentar nuevos retos.</p>
+            
+            <h3>Áreas de enfoque</h3>
+            <ul>
+                <li>Desarrollo web</li>
+                <li>Automatización de procesos</li>
+                <li>Resolución de problemas</li>
+            </ul>
+            
+            <h3>Galería de imágenes</h3>
+            <div class="galeria">
+                <img src="Fotos/Captura de pantalla 2025-08-21 101407.png" alt="Proyecto 1">
+                <img src="Fotos/Captura de pantalla 2025-08-21 101538.png" alt="Código">
+                <img src="Fotos/Captura de pantalla 2025-08-21 101659.png" alt="Proyecto 2">
+                <img src="Fotos/Captura de pantalla 2025-08-21 101815.png" alt="Código">
+            </div>
+            
+            <h3>Objetivos académicos/profesionales</h3>
+            <ul>
+                <li>Finalizar mi formación tecnológica en el SENA</li>
+                <li>Participar en proyectos reales de desarrollo</li>
+                <li>Mejorar mis habilidades en programación y trabajo en equipo</li>
+            </ul>
 
-    <h3>Habilidades blandas</h3>
-    <ul>
-        <li>Comunicación</li>
-        <li>Trabajo en equipo</li>
-        <li>Adaptabilidad</li>
-        <li>Pensamiento crítico</li>
-    </ul>
+            <h3>Habilidades blandas</h3>
+            <ul>
+                <li>Comunicación</li>
+                <li>Trabajo en equipo</li>
+                <li>Adaptabilidad</li>
+                <li>Pensamiento crítico</li>
+            </ul>
 
-    <h3>Habilidades técnicas</h3>
-    <ul>
-        <li>Ofimática (Word, Excel, PowerPoint)</li>
-        <li>Programación (HTML, CSS, Flowgorithm, visual code)</li>
-        <li>Diseño básico</li>
-    </ul>
+            <h3>Habilidades técnicas</h3>
+            <ul>
+                <li>Ofimática (Word, Excel, PowerPoint)</li>
+                <li>Programación (HTML, CSS, Flowgorithm, Visual Studio Code)</li>
+                <li>Diseño básico</li>
+            </ul>
+        </div>
+    </div>
 </body>
 </html>
